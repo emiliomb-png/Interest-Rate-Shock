@@ -1,6 +1,6 @@
 # Effects of a Monetary Policy Shock: A Bayesian SVAR with MCMC
 
-This project estimates a Bayesian structural vector autoregression (SVAR) on U.S. macroeconomic data to study how a surprise rise in the federal funds rate affects production, unemployment and prices. It was written for a class blog post.
+This project estimates a Bayesian structural vector autoregression (SVAR) on U.S. macroeconomic data to study how a surprise rise in the federal funds rate affects production, unemployment and prices.
 
 ## Files
 
